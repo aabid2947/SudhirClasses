@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.tejgroups.SudhirClasses">
+
+    <uses-sdk tools:overrideLibrary="sun.bob.mcalendarview" />
+
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" /> <!-- <uses-permission android:name="android.permission.GET_ACCOUNTS" /> -->
+    <uses-permission
+        android:name="android.permission.GET_ACCOUNTS"
+        android:maxSdkVersion="22" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.USE_CREDENTIALS"
+        android:maxSdkVersion="22" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-feature android:name="android.hardware.camera" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/AppTheme">
+
+        <uses-library android:name="org.apache.http.legacy" android:required="false" />
+
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.StudentHomeworkRemark"></activity>
+        <activity
+            android:name="com.tejgroups.SudhirClasses.MainActivity"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.Splash"
+            android:theme="@style/AppTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.tejgroups.SudhirClasses.Login"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.Views.SubjectsActivity"
+            android:label="Subjects" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.TestMarks" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.Attendence" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.Fees" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.QuestionPaper" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.QPaper_OnClick" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.Views.Timetable"
+            android:label="Time Table" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.Views.ExamTimetable"
+            android:label="Exam Timetable" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.Forum" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.Views.NotificationListActivity"
+            android:label="Notifications"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.Calender" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.AboutInstitute" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.AboutApp" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.Views.FirstPage"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.Views.SignIn"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.StaffModule.HomePage"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name="com.tejgroups.SudhirClasses.Contact_us" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.StaffAtendance" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.AddAttendance" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.FacultyPortal" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.StaffTimetable" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.AdminModule.AdminDashboard"
+            android:label="Admin Panel"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.Installments" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.Homework" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.HomeworkOnClick" />
+        <activity android:name="com.tejgroups.SudhirClasses.AdminModule.Main2Activity" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.DisplayClass" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.DisplaySubject" />
+
+        <service
+            android:name="com.tejgroups.SudhirClasses.PushNotification.MyFirebaseMessagingService"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <provider
+            android:name="android.support.v4.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <activity android:name="com.tejgroups.SudhirClasses.About_us" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.TestTimetable" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.AddNewTest" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.Attendance" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.StaffSubjects" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.StaffModule.StaffMainPage"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.AdminModule.AdminLogin"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name="com.tejgroups.SudhirClasses.AdminModule.AdminLoginSession" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.StaffModule.StaffLogin"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name="com.tejgroups.SudhirClasses.UploadPdf" />
+        <activity android:name="com.tejgroups.SudhirClasses.AdminModule.AddAboutUs" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.DisplayHomework" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.Staff_homework_onclick" />
+        <activity android:name="com.tejgroups.SudhirClasses.StaffModule.AddMarkScore" />
+        <activity android:name="com.tejgroups.SudhirClasses.Views.Attendance1" />
+        <activity android:name="com.tejgroups.SudhirClasses.GraphReport" />
+        <activity
+            android:name="com.tejgroups.SudhirClasses.StaffModule.AddNewHomework"
+            android:theme="@style/AppTheme.NoActionBar" />
+    </application>
+
+</manifest>

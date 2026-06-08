@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.tejgroups.SudhirClasses.StaffModule.AddAttendance"
+    android:gravity="center_horizontal"
+    android:background="@drawable/b">
+<TextView
+    android:layout_centerHorizontal="true"
+    android:id="@+id/total_stud"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Total : Student"
+    android:textSize="25dp"
+    android:textColor="#000"
+    android:layout_marginTop="20dp"
+    />
+    <Button
+        android:id="@+id/btn_submit"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:gravity="center"
+        android:textColor="@color/colorPrimary"
+        android:textSize="20dp"
+        android:background="#fff"
+
+        />
+    <android.support.v7.widget.RecyclerView
+        android:layout_margin="10dp"
+        android:layout_above="@id/btn_submit"
+        android:layout_below="@id/total_stud"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/stud_list"
+        ></android.support.v7.widget.RecyclerView>
+
+</RelativeLayout>

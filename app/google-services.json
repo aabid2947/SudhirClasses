@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "36564708093",
+    "project_id": "sudhir-classes-c0fce",
+    "storage_bucket": "sudhir-classes-c0fce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36564708093:android:b7ec4493cf89a8f11dec94",
+        "android_client_info": {
+          "package_name": "com.sudhir.classmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADarE8ZyrIZ_adBr1l8uVrxt2xANb5lco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36564708093:android:1e312fff9c8ea0741dec94",
+        "android_client_info": {
+          "package_name": "com.tejgroups.SudhirClassesApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADarE8ZyrIZ_adBr1l8uVrxt2xANb5lco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragments.DashboardFragment"
+    android:background="#eee">
+
+    <!-- TODO: Update blank fragment layout -->
+    <android.support.v7.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorPrimary"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/imageview_profile"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:scaleType="centerCrop"
+                android:layout_margin="5dp"
+                android:src="@drawable/profile" />
+            <TextView
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/imageview_profile"
+                android:id="@+id/name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="20dp"
+                android:layout_marginLeft="10dp"
+                android:textColor="#fff"/>
+
+            <TextView
+                android:layout_marginRight="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/imageview_profile"
+                android:layout_alignParentEnd="true"
+                android:text="@string/app_name"
+                android:textColor="#fff"
+                android:textSize="18dp"
+                android:textStyle="bold"
+                android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </android.support.v7.widget.Toolbar>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/toolbar"
+        android:layout_alignParentLeft="true"
+        android:layout_marginBottom="2dp">
+
+        <ScrollView
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <android.support.v7.widget.CardView
+                    android:id="@+id/bankcardId"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_margin="5dp"
+                    android:clickable="true"
+                    android:foreground="?android:attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    app:cardCornerRadius="7dp"
+                    app:cardBackgroundColor="#fff">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:background="@drawable/color4">
+
+                        <TextView
+                            android:id="@+id/txtAtten"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Attendance"
+                            android:textColor="#fff"
+                            android:textSize="18dp"
+                            android:textStyle="bold"/>
+
+
+                        <View
+                            android:id="@+id/view"
+                            android:layout_marginTop="5dp"
+                            android:layout_below="@id/txtAtten"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:background="#fff"
+                            />
+
+                        <RelativeLayout
+                            android:layout_below="@id/view"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+                        <LinearLayout
+                            android:weightSum="3"
+                            android:id="@+id/linear_layout"
+                            android:layout_width="53dp"
+                            android:layout_height="match_parent"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginTop="27dp"
+                            android:layout_marginLeft="10dp"
+                            android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_weight="1"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="0dp"
+                                    android:text="Present"
+                                    android:textColor="#000"
+                                    android:textSize="15dp" />
+                                <TextView
+                                    android:layout_weight="1"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="0dp"
+                                    android:layout_alignParentTop="true"
+                                    android:text="Absent"
+                                    android:textColor="#000"
+                                    android:textSize="15dp" />
+                               <TextView
+                                   android:layout_weight="1"
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="0dp"
+                                   android:text="Holiday"
+                                   android:textColor="#000"/>
+
+                        </LinearLayout>
+
+                        <com.github.mikephil.charting.charts.HorizontalBarChart
+                            android:id="@+id/chart2"
+                            android:layout_toEndOf="@id/linear_layout"
+                            android:layout_toRightOf="@id/linear_layout"
+                            android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginRight="-26dp"
+                            android:layout_marginBottom="-30dp"/>
+                        </RelativeLayout>
+                    </RelativeLayout>
+                </android.support.v7.widget.CardView>
+
+                <android.support.v7.widget.CardView
+                    android:id="@+id/bankcardId1"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:clickable="true"
+                    android:foreground="?android:attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    app:cardCornerRadius="7dp"
+                    app:cardBackgroundColor="#fff"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:background="@drawable/color3">
+
+
+                        <TextView
+                            android:id="@+id/txttest"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Test Result"
+                            android:textColor="#fff"
+                            android:textSize="18dp"
+                            android:textStyle="bold"
+                            />
+
+                        <View
+                            android:layout_marginTop="5dp"
+                            android:layout_below="@id/txttest"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:background="#fff"
+                            />
+                        <com.github.mikephil.charting.charts.PieChart
+                            android:id="@+id/chart1"
+                            android:layout_width="160dp"
+                            android:layout_height="160dp"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginTop="-50dp"
+                            android:layout_marginBottom="-35dp"
+                            android:layout_marginLeft="5dp"
+                            android:layout_marginRight="5dp"
+                            />
+
+                        <RelativeLayout
+                            android:layout_width="100dp"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentBottom="true"
+                            android:layout_alignParentRight="true"
+                            android:layout_marginBottom="20dp"
+                            android:layout_marginRight="60dp">
+
+
+                            <LinearLayout
+                                android:id="@+id/passed"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+                                <RelativeLayout
+                                    android:layout_marginRight="5dp"
+                                    android:layout_gravity="center_vertical"
+                                    android:layout_width="10dp"
+                                    android:layout_height="10dp"
+                                    android:background="#ec8b4a">
+
+                                </RelativeLayout>
+                                <TextView
+                                    android:id="@+id/pass_cnt"
+                                    android:textSize="15dp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentLeft="true"
+                                    android:layout_alignParentStart="true"
+                                    android:layout_alignParentTop="true"
+                                    android:text=""
+                                    android:textColor="#fff"/>
+
+
+                            </LinearLayout>
+
+
+                            <LinearLayout
+                                android:layout_marginTop="10dp"
+                                android:layout_below="@id/passed"
+                                android:id="@+id/fail"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+                                <RelativeLayout
+                                    android:layout_marginRight="5dp"
+                                    android:layout_gravity="center_vertical"
+                                    android:layout_width="10dp"
+                                    android:layout_height="10dp"
+                                    android:background="#d62e56"></RelativeLayout>
+                                <TextView
+                                    android:id="@+id/fail_cnt"
+                                    android:textSize="15dp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text=""
+                                    android:textColor="#fff"/>
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="10dp"
+                                android:layout_below="@id/fail"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+                                <RelativeLayout
+                                    android:layout_marginRight="5dp"
+                                    android:layout_gravity="center_vertical"
+                                    android:layout_width="10dp"
+                                    android:layout_height="10dp"
+                                    android:background="#f7e66c"></RelativeLayout>
+                                <TextView
+                                    android:id="@+id/absent1"
+                                    android:textSize="15dp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentLeft="true"
+                                    android:layout_alignParentStart="true"
+                                    android:text=""
+                                    android:textColor="#fff"
+                                    />
+
+                            </LinearLayout>
+                        </RelativeLayout>
+                    </RelativeLayout>
+                </android.support.v7.widget.CardView>
+
+                <LinearLayout
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipToPadding="false"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginTop="5dp">
+
+                    <android.support.v7.widget.CardView
+                        android:id="@+id/timetable_card"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:clickable="true"
+                        android:foreground="?android:attr/selectableItemBackground"
+                        android:layout_marginRight="5dp"
+                        app:cardCornerRadius="7dp">
+                        <RelativeLayout
+                            android:background="@drawable/timetable21"
+                            android:layout_gravity="center"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="#000"
+                                android:alpha="0.7"></RelativeLayout>
+                            <TextView
+                                android:textStyle="bold"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerInParent="true"
+                                android:text="Time Table"
+                                android:textColor="#fff"
+                                android:textSize="20dp" />
+                        </RelativeLayout>
+                    </android.support.v7.widget.CardView>
+
+                    <android.support.v7.widget.CardView
+                        android:id="@+id/homework_card"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:clickable="true"
+                        android:foreground="?android:attr/selectableItemBackground"
+                        android:layout_marginRight="5dp"
+                        app:cardCornerRadius="7dp">
+                        <RelativeLayout
+                            android:background="@drawable/homework20"
+                            android:layout_gravity="center"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="#000"
+                                android:alpha="0.7"></RelativeLayout>
+                            <TextView
+                                android:textStyle="bold"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerInParent="true"
+                                android:text="Homework"
+                                android:textColor="#fff"
+                                android:textSize="20dp" />
+                        </RelativeLayout>
+                    </android.support.v7.widget.CardView>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_marginBottom="5dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+                    <android.support.v7.widget.CardView
+                        android:id="@+id/questionpaper_card"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:clickable="true"
+                        android:foreground="?android:attr/selectableItemBackground"
+                        android:layout_marginRight="5dp"
+                        app:cardCornerRadius="7dp">
+                        <RelativeLayout
+                            android:background="@drawable/color2"
+                            android:layout_gravity="center"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+                            <TextView
+                                android:layout_marginLeft="10dp"
+                                android:layout_centerInParent="true"
+                                android:textStyle="bold"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Question Paper"
+                                android:textColor="#fff"
+                                android:textSize="20dp" />
+                            <ImageView
+                                android:layout_marginLeft="5dp"
+                                android:layout_centerVertical="true"
+                                android:layout_alignParentRight="true"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/q_paper"/>
+                        </RelativeLayout>
+                    </android.support.v7.widget.CardView>
+                    <android.support.v7.widget.CardView
+                        android:id="@+id/fees_card"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="100dp"
+                        android:clickable="true"
+                        android:foreground="?android:attr/selectableItemBackground"
+                        android:layout_marginRight="5dp"
+                        app:cardCornerRadius="7dp">
+                        <RelativeLayout
+                            android:background="@drawable/color1"
+                            android:layout_gravity="center"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+                            <TextView
+                                android:layout_marginLeft="10dp"
+                                android:layout_centerInParent="true"
+                                android:textStyle="bold"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Fees Details"
+                                android:textColor="#fff"
+
+                                android:textSize="20dp"
+                                 />
+                            <ImageView
+                                android:layout_marginRight="5dp"
+                                android:layout_centerVertical="true"
+                                android:layout_alignParentRight="true"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/fees1"/>
+                        </RelativeLayout>
+                    </android.support.v7.widget.CardView>
+                </LinearLayout>
+                <android.support.v7.widget.CardView
+                    android:id="@+id/complaint_card"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="1"
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:clickable="true"
+                    android:visibility="gone"
+                    android:foreground="?android:attr/selectableItemBackground"
+                    android:layout_marginRight="5dp"
+                    app:cardCornerRadius="7dp">
+                    <RelativeLayout
+                        android:background="@drawable/complaint"
+                        android:layout_gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="#000"
+                            android:alpha="0.5">
+
+                        </RelativeLayout>
+                        <TextView
+                            android:layout_marginLeft="10dp"
+                            android:layout_centerVertical="true"
+                            android:textStyle="bold"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Complaint Box"
+                            android:textColor="#fff"
+                            android:textSize="20dp"
+                            android:layout_centerInParent="true"/>
+                        <ImageView
+                            android:layout_marginLeft="10dp"
+                            android:layout_centerVertical="true"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:src="@drawable/complaint3"/>
+                    </RelativeLayout>
+                </android.support.v7.widget.CardView>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </RelativeLayout>
+
+
+</RelativeLayout>

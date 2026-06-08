@@ -1,0 +1,39 @@
+# ── Android / Gradle ───────────────────────────────
+*.iml
+.gradle/
+/local.properties
+/build/
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/release/
+
+# Build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ── Signing keys / keystores — NEVER COMMIT ────────
+*.jks
+*.keystore
+
+# ── IDE ────────────────────────────────────────────
+/.idea/
+.DS_Store
+
+# ── SVN leftovers ──────────────────────────────────
+.svn/
+
+# ── Backend secrets (referenced by PHP) ────────────
+dbConfig.php
+firebase-service-account.json
+*-service-account.json
+
+# ── Logs ───────────────────────────────────────────
+*.log
+
+# ── Local test scratch dir ─────────────────────────
+test/

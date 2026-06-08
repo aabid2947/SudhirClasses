@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/inq_id"
+        android:visibility="invisible"/>
+<TextView
+    android:layout_centerVertical="true"
+    android:id="@+id/first_letter"
+    android:layout_width="30dp"
+    android:layout_height="30dp"
+    android:background="@drawable/rounded_button"
+    android:text="S"
+    android:gravity="center"
+    android:textColor="#fff"
+    android:textSize="20dp"
+    android:textStyle="bold" />
+    <TextView
+        android:id="@+id/name"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/first_letter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Demo Demo"
+        android:textSize="18dp"
+        android:textColor="#000"
+        android:layout_marginLeft="10dp"/>
+
+    <CheckBox
+        android:id="@+id/a"
+        android:layout_centerVertical="true"
+        android:layout_alignParentRight="true"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:text="A"
+        android:textSize="20dp"
+        android:gravity="center"
+        android:button="@drawable/absenty"
+        android:background="@drawable/a_round"
+        />
+    <CheckBox
+        android:id="@+id/p"
+        android:layout_centerVertical="true"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:text="P"
+        android:textSize="20dp"
+        android:gravity="center"
+        android:layout_toLeftOf="@id/a"
+        android:layout_marginRight="5dp"
+        android:button="@drawable/presenty"
+        android:background="@drawable/presenty_color"
+        />
+</RelativeLayout>

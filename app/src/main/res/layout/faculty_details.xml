@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:id="@+id/layout">
+
+   <RelativeLayout
+       android:layout_width="100dp"
+       android:layout_height="100dp"
+       android:background="#999">
+       <TextView
+           android:id="@+id/s_id"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:text="1"
+           android:visibility="invisible"/>
+       <ImageView
+           android:id="@+id/img"
+           android:layout_width="match_parent"
+           android:layout_height="match_parent"
+           android:src="@drawable/logo"
+           android:layout_margin="5dp"
+           android:scaleType="centerCrop"/>
+   </RelativeLayout>
+<LinearLayout
+    android:layout_marginLeft="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <TextView
+        android:layout_gravity="left"
+        android:id="@+id/fname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Demo"
+        android:textColor="#000"
+        android:textSize="20dp"
+        />
+
+    <TextView
+        android:id="@+id/desg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Maths"
+        android:textSize="16dp"
+        android:layout_marginTop="5dp"
+        android:layout_gravity="left"
+        />
+</LinearLayout>
+</LinearLayout>
